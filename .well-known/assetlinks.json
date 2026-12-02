@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.newwaycommunity",
+      "sha256_cert_fingerprints": [
+        "8D:3C:9E:83:C1:90:38:28:02:5D:BC:A1:81:2D:74:5D:60:53:DE:2A:55:3D:0C:74:8A:E0:A7:F4:30:FB:2E:F5"
+      ]
+    }
+  }
+]
